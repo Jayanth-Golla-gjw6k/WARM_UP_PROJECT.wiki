@@ -9,9 +9,10 @@ Steps:
 6.	Read the text file using inbuilt methods.
 
 Project Explanation in Detail:
+
 1)
 
- 
+ ![](https://github.com/Jayanth-Golla-gjw6k/WARM_UP_PROJECT/blob/main/01.jpg)
 There will be no NLTK package internally in Jupyter Notebook, so we need to install it by using !pip install nltk command. This package is used for removing stop words.
 
 2)
