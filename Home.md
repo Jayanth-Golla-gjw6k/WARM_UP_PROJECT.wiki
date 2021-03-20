@@ -62,7 +62,7 @@ In the above function, I am going to pass each article data separately and it re
 In this, I am calculating the length of each article and printing it, by passing it to the ‘preprocising_article’ function where it returns length.
 
 11)
- 
+ ![](https://github.com/Jayanth-Golla-gjw6k/WARM_UP_PROJECT/blob/main/11.jpg)
 
 Our task is to find the article which contains more number of words(length). And ‘us’ is the longest news article posted with length of 1613818.
 
